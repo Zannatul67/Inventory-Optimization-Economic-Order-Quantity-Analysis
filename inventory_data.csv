@@ -1,0 +1,21 @@
+SKU,Product,Annual_Demand_D,Ordering_Cost_S,Unit_Cost,Holding_Rate
+SKU001,Laptop Stand,1200,450,22,0.12
+SKU002,Wireless Mouse,2500,350,18,0.15
+SKU003,Mechanical Keyboard,1600,700,25,0.14
+SKU004,USB-C Hub,2100,500,20,0.13
+SKU005,Webcam,900,650,28,0.16
+SKU006,Headset,1400,550,24,0.15
+SKU007,Monitor Arm,700,900,30,0.12
+SKU008,External SSD,1100,800,32,0.13
+SKU009,Desk Lamp,1800,300,15,0.11
+SKU010,Power Bank,2300,400,19,0.14
+SKU011,Bluetooth Speaker,1300,600,23,0.15
+SKU012,HDMI Cable,3500,150,10,0.1
+SKU013,Keyboard Wrist Rest,1000,250,12,0.11
+SKU014,Laptop Sleeve,1700,300,14,0.12
+SKU015,Phone Stand,2600,180,11,0.1
+SKU016,USB Flash Drive,3200,120,9,0.11
+SKU017,Ethernet Adapter,1500,220,13,0.12
+SKU018,Mouse Pad,2800,100,8,0.1
+SKU019,Cable Organizer,2400,90,7,0.1
+SKU020,Surge Protector,1000,750,26,0.13
